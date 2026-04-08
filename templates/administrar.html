@@ -25,13 +25,13 @@
             <tbody>
                 {% for persona in registros %}
                 <tr>
-                    <td>{{ persona[0] }}</td>
                     <td>{{ persona[1] }}</td>
                     <td>{{ persona[2] }}</td>
                     <td>{{ persona[3] }}</td>
                     <td>{{ persona[4] }}</td>
+                    <td>{{ persona[5] }}</td>
                     <td>
-                        <form action="/eliminar/{{ persona[0] }}" method="post" style="margin: 0;">
+                        <form action="/eliminar/{{ persona[1] }}" method="post" style="margin: 0;">
                             <button type="submit" class="delete-btn">Eliminar</button>
                         </form>
                     </td>
